@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.env*
+*.log
+db.sqlite3
+__pycache__/
+.venv/
+.DS_Store
