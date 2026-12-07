@@ -89,3 +89,14 @@ Project #82, Phase 5: Flagship products, in Manzi's
 ---
 
 Built by [Manzi](https://github.com/Manzi-ol).
+
+## Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Manzi-ol/exam-prep-ai)
+
+The repo ships a `render.yaml` blueprint, a `Procfile`, and a `Dockerfile`, so it can run on any container host:
+
+```bash
+docker build -t exam-prep-ai .
+docker run -p 3000:3000 -e PORT=3000 exam-prep-ai
+```

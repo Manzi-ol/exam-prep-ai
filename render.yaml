@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: exam-prep-ai
+    runtime: node
+    plan: free
+    buildCommand: "npm install && npm run build"
+    startCommand: "npm run start -- -p $PORT"
+    envVars:
+      - key: NODE_VERSION
+        value: "20.11.1"
